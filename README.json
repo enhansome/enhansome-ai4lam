@@ -120,7 +120,7 @@
                 "open_issues": 92,
                 "owner": "mlabonne",
                 "repo": "llm-course",
-                "stars": 85335,
+                "stars": 85361,
                 "topics": [
                   "course",
                   "large-language-models",
@@ -150,11 +150,11 @@
                 "id": 21872392,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T18:41:27Z",
+                "last_commit": "2026-11-30T14:46:58Z",
                 "open_issues": 41,
                 "owner": "josephmisiti",
                 "repo": "awesome-machine-learning",
-                "stars": 74940,
+                "stars": 74944,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:11:28.746Z"
@@ -175,7 +175,7 @@
                 "open_issues": 90,
                 "owner": "ChristosChristofidis",
                 "repo": "awesome-deep-learning",
-                "stars": 29245,
+                "stars": 29249,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -203,10 +203,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2025-07-31T02:38:24Z",
-                "open_issues": 518,
+                "open_issues": 516,
                 "owner": "Hannibal046",
                 "repo": "Awesome-LLM",
-                "stars": 27525,
+                "stars": 27527,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:11:28.746Z"
@@ -286,10 +286,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-20T23:32:14Z",
-                "open_issues": 4,
+                "open_issues": 8,
                 "owner": "keon",
                 "repo": "awesome-nlp",
-                "stars": 19192,
+                "stars": 19194,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -319,7 +319,7 @@
                 "open_issues": 48,
                 "owner": "ujjwalkarn",
                 "repo": "Machine-Learning-Tutorials",
-                "stars": 18394,
+                "stars": 18397,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -349,10 +349,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-20T12:16:34Z",
-                "open_issues": 1448,
+                "open_issues": 1443,
                 "owner": "steven2358",
                 "repo": "awesome-generative-ai",
-                "stars": 12875,
+                "stars": 12876,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -382,7 +382,7 @@
                 "open_issues": 47,
                 "owner": "kjw0612",
                 "repo": "awesome-deep-vision",
-                "stars": 11196,
+                "stars": 11199,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:11:28.746Z"
@@ -403,7 +403,7 @@
                 "open_issues": 4,
                 "owner": "dk-liang",
                 "repo": "Awesome-Visual-Transformer",
-                "stars": 3589,
+                "stars": 3590,
                 "topics": [
                   "detr",
                   "transformer",
@@ -664,11 +664,11 @@
                 "id": 741297064,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-13T15:24:54Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-30T22:30:01Z",
+                "open_issues": 4,
                 "owner": "datalab-to",
                 "repo": "surya",
-                "stars": 21634,
+                "stars": 21632,
                 "topics": [
                   "deep-learning",
                   "document-ai",
@@ -898,7 +898,7 @@
                 "open_issues": 12,
                 "owner": "niderhoff",
                 "repo": "nlp-datasets",
-                "stars": 6011,
+                "stars": 6012,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:11:28.746Z"
@@ -943,7 +943,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:26:44.363Z",
+    "last_updated": "2026-12-01T04:10:24.519Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome AI in libraries, archives, and museum collections from around the world 🕶️",
@@ -952,7 +952,7 @@
       "language": "SCSS",
       "license": "CC0-1.0",
       "last_commit": "2024-06-17T16:09:28Z",
-      "open_issues": 98,
+      "open_issues": 99,
       "owner": "AI4LAM",
       "repo": "awesome-ai4lam",
       "stars": 195,
