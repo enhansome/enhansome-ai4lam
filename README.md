@@ -77,9 +77,9 @@ Please note: the appearance of a resource on this list does not constitute an of
 
 ### Natural language processing
 
-* [NLP course](https://lena-voita.github.io/nlp_course.html) and associated [GitHub repo](https://github.com/yandexdataschool/nlp_course#readme) ⭐ 10,812 | 🐛 10 | 🌐 Jupyter Notebook | 📅 2026-11-25 – by Elena Voita
+* [NLP course](https://lena-voita.github.io/nlp_course.html) and associated [GitHub repo](https://github.com/yandexdataschool/nlp_course#readme) ⭐ 10,826 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2026-12-22 – by Elena Voita
 * [NLP in Python - Quickstart Guide](https://github.com/NirantK/NLP_Quickbook#readme) ⭐ 607 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2024-01-31
-* [Hands-on NLTK Tutorial](https://github.com/hb20007/hands-on-nltk-tutorial#readme) ⭐ 569 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-04-17
+* [Hands-on NLTK Tutorial](https://github.com/hb20007/hands-on-nltk-tutorial#readme) ⭐ 568 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-04-17
 * [A Code-First Introduction to NLP](https://www.fast.ai/posts/2019-07-08-fastai-nlp.html) – by Rachel Thomas of fast.ai
 * [NLP accelerated class](https://www.youtube.com/playlist?list=PL8P_Z6C4GcuWfAq8Pt6PBYlck4OprHXsw) – by Machine Learning University
 * [Overview of deep learning techniques applied to NLP (2018)](https://nlpoverview.com/index.html)
@@ -88,7 +88,7 @@ Please note: the appearance of a resource on this list does not constitute an of
 
 ### Generative AI
 
-* [Large Language Model Course](https://github.com/mlabonne/llm-course#readme) ⭐ 85,399 | 🐛 92 | 📅 2026-02-05
+* [Large Language Model Course](https://github.com/mlabonne/llm-course#readme) ⭐ 86,098 | 🐛 93 | 📅 2026-02-05
 * [A Very Gentle Introduction to LLMs without the Hype](https://mark-riedl.medium.com/a-very-gentle-introduction-to-large-language-models-without-the-hype-5f67941fa59e) – by Mark Riedl
 * [What are large language models (LLMs)?](https://www.youtube.com/watch?v=iR2O2GPbB0E) – (YouTube) by Google for Developers
 * [A brief introduction to GenAI](https://docs.google.com/presentation/d/1X3VpadTOsUe2neFts24pURy3nNQ2k64k4d3MEqHlEgk/edit#slide=id.g25b6aed46c6_0_492) – by U. Michigan MIDAS
@@ -108,23 +108,23 @@ Please note: the appearance of a resource on this list does not constitute an of
 
 ### Other "awesome" lists in AI and ML
 
-* [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning#readme) ⭐ 74,955 | 🐛 43 | 🌐 Python | 📅 2026-11-30
-* [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning#readme) ⭐ 29,252 | 🐛 90 | 📅 2025-05-26
-* [Awesome LLM](https://github.com/Hannibal046/Awesome-LLM#readme) ⭐ 27,533 | 🐛 461 | 📅 2025-07-31
-* [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision#readme) ⭐ 23,674 | 🐛 97 | 📅 2024-05-17
-* [Awesome Production Machine Learning](https://github.com/EthicalML/awesome-production-machine-learning#readme) ⭐ 21,131 | 🐛 44 | 📅 2026-12-01
-* [Awesome NLP](https://github.com/keon/awesome-nlp#readme) ⭐ 19,196 | 🐛 10 | 📅 2026-11-20
-* [Awesome Machine Learning & Deep Learning Tutorials](https://github.com/ujjwalkarn/Machine-Learning-Tutorials#readme) ⭐ 18,403 | 🐛 48 | 📅 2024-06-12
-* [Awesome Generative AI](https://github.com/steven2358/awesome-generative-ai#readme) ⭐ 12,879 | 🐛 1,440 | 📅 2026-11-20
-* [Awesome Deep Vision](https://github.com/kjw0612/awesome-deep-vision#readme) ⭐ 11,199 | 🐛 47 | 📅 2023-08-15
+* [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning#readme) ⭐ 75,060 | 🐛 25 | 🌐 Python | 📅 2026-12-29
+* [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning#readme) ⭐ 29,345 | 🐛 92 | 📅 2025-05-26
+* [Awesome LLM](https://github.com/Hannibal046/Awesome-LLM#readme) ⭐ 27,579 | 🐛 511 | 📅 2025-07-31
+* [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision#readme) ⭐ 23,690 | 🐛 100 | 📅 2024-05-17
+* [Awesome Production Machine Learning](https://github.com/EthicalML/awesome-production-machine-learning#readme) ⭐ 21,208 | 🐛 45 | 📅 2027-01-01
+* [Awesome NLP](https://github.com/keon/awesome-nlp#readme) ⭐ 19,239 | 🐛 25 | 📅 2026-12-17
+* [Awesome Machine Learning & Deep Learning Tutorials](https://github.com/ujjwalkarn/Machine-Learning-Tutorials#readme) ⭐ 18,458 | 🐛 49 | 📅 2024-06-12
+* [Awesome Generative AI](https://github.com/steven2358/awesome-generative-ai#readme) ⭐ 12,943 | 🐛 1,402 | 📅 2026-12-31
+* [Awesome Deep Vision](https://github.com/kjw0612/awesome-deep-vision#readme) ⭐ 11,194 | 🐛 48 | 📅 2023-08-15
 * [Awesome Visual Transformer](https://github.com/dk-liang/Awesome-Visual-Transformer#readme) ⭐ 3,590 | 🐛 4 | 📅 2025-01-07
-* [Awesome Image Classification](https://github.com/weiaicunzai/awesome-image-classification#readme) ⭐ 3,073 | 🐛 2 | 📅 2022-04-20
-* [Awesome Deep Learning Resources](https://github.com/guillaume-chevalier/awesome-deep-learning-resources#readme) ⭐ 1,820 | 🐛 14 | 📅 2024-01-18
-* [Awesome Document Understanding](https://github.com/tstanislawek/awesome-document-understanding#readme) ⭐ 1,545 | 🐛 16 | 📅 2023-06-02
-* [Awesome Software Engineering for Machine Learning](https://github.com/SE-ML/awesome-seml#readme) ⭐ 1,376 | 🐛 9 | 📅 2024-03-26
-* [Awesome Deep Learning for Natural Language Processing (NLP)](https://github.com/brianspiering/awesome-dl4nlp#readme) ⭐ 1,311 | 🐛 1 | 📅 2026-01-24
-* [Awesome Natural Language Generation](https://github.com/accelerated-text/awesome-nlg#readme) ⭐ 484 | 🐛 0 | 📅 2026-09-22
-* [Awesome XAI](https://github.com/altamiracorp/awesome-xai#readme) ⭐ 202 | 🐛 1 | 📅 2021-05-04
+* [Awesome Image Classification](https://github.com/weiaicunzai/awesome-image-classification#readme) ⭐ 3,077 | 🐛 2 | 📅 2022-04-20
+* [Awesome Deep Learning Resources](https://github.com/guillaume-chevalier/awesome-deep-learning-resources#readme) ⭐ 1,823 | 🐛 14 | 📅 2024-01-18
+* [Awesome Document Understanding](https://github.com/tstanislawek/awesome-document-understanding#readme) ⭐ 1,548 | 🐛 20 | 📅 2023-06-02
+* [Awesome Software Engineering for Machine Learning](https://github.com/SE-ML/awesome-seml#readme) ⭐ 1,374 | 🐛 9 | 📅 2024-03-26
+* [Awesome Deep Learning for Natural Language Processing (NLP)](https://github.com/brianspiering/awesome-dl4nlp#readme) ⭐ 1,310 | 🐛 2 | 📅 2026-01-24
+* [Awesome Natural Language Generation](https://github.com/accelerated-text/awesome-nlg#readme) ⭐ 482 | 🐛 1 | 📅 2026-09-22
+* [Awesome XAI](https://github.com/altamiracorp/awesome-xai#readme) ⭐ 205 | 🐛 1 | 📅 2021-05-04
 * [Awesome Jupyter GLAM](https://github.com/LibraryCarpentry/awesome-jupyter-glam#readme) ⭐ 19 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2021-10-06
 * [The NLP Index](https://index.quantumstat.com)
 
@@ -134,7 +134,7 @@ Note: datasets for training and testing are listed in a [separate section](#data
 
 ### Document analysis, transcription, and labeling
 
-* [Surya](https://github.com/VikParuchuri/surya#readme) ⭐ 21,636 | 🐛 5 | 🌐 Python | 📅 2026-12-02 – multilingual document OCR toolkit with line-level text detection
+* [Surya](https://github.com/VikParuchuri/surya#readme) ⭐ 21,710 | 🐛 17 | 🌐 Python | 📅 2026-12-31 – multilingual document OCR toolkit with line-level text detection
 * [HTRFLOW demo](https://huggingface.co/spaces/Riksarkivet/htr_demo) and associated [GitHub repo](https://github.com/Swedish-National-Archives-AI-lab/htrflow_app) ⭐ 40 | 🐛 1 | 🌐 HTML | 📅 2026-03-19 – explore AI models for Handwritten Text Recogntion (Swedish National Archives)
 * [Distributed Annotation 'n' Enrichment (DANE)](https://github.com/CLARIAH/DANE#readme) ⭐ 5 | 🐛 3 | 🌐 Python | 📅 2024-08-02 – compute task assignment & file storage for automatic annotation of content ([CLARIAH](https://www.clariah.nl/about-clariah), Norway)
 * [Arkindex](https://teklia.com/blog/arkindex-goes-open-source/) – open-source platform for managing & processing collections of digitized documents
@@ -160,7 +160,7 @@ Note: datasets for training and testing are listed in a [separate section](#data
 
 ### Indexing and classification
 
-* [Annif](https://annif.org) and [associated tutorial](https://github.com/NatLibFi/Annif-tutorial) ⭐ 51 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-07-20 – tool for automated subject indexing and classification (National Library of Finland)
+* [Annif](https://annif.org) and [associated tutorial](https://github.com/NatLibFi/Annif-tutorial) ⭐ 53 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-07-20 – tool for automated subject indexing and classification (National Library of Finland)
 
 ### Search and retrieval
 
@@ -195,8 +195,8 @@ There are many (G)LAM-related datasets on Hugging Face. The following links will
 
 ### Datasets available elsewhere
 
-* [nlp-datasets](https://github.com/niderhoff/nlp-datasets#readme) ⭐ 6,012 | 🐛 12 | 📅 2023-02-15 – free/public domain datasets with text data for use in NLP
-* [Gensim datasets](https://github.com/piskvorky/gensim-data#readme) ⭐ 1,061 | 🐛 20 | 🌐 Python | 📅 2018-03-16 – repository of datasets for unstructured text processing
+* [nlp-datasets](https://github.com/niderhoff/nlp-datasets#readme) ⭐ 6,009 | 🐛 14 | 📅 2023-02-15 – free/public domain datasets with text data for use in NLP
+* [Gensim datasets](https://github.com/piskvorky/gensim-data#readme) ⭐ 1,062 | 🐛 20 | 🌐 Python | 📅 2018-03-16 – repository of datasets for unstructured text processing
 * [HTR datasets in Zenodo](https://zenodo.org/search?q=metadata.subjects.subject%3A%22handwritten%20text%20recognition%22\&l=list\&p=1\&s=10\&sort=bestmatch) – subject search in Zenodo
 * [HTR-United](https://htr-united.github.io) – datasets for training transcription or segmentation models
 * [Kaggle datasets](https://www.kaggle.com/datasets)
@@ -247,7 +247,7 @@ There are many (G)LAM-related datasets on Hugging Face. The following links will
 * [A Comprehensive AI Policy Education Framework for University Teaching and Learning](https://educationaltechnologyjournal.springeropen.com/articles/10.1186/s41239-023-00408-3) by C. K. Y. Chan in *International Journal of Educational Technology in Higher Education*, 20(38), 2023.
 * [A Framework for U.S. AI Governance: Creating a Safe and Thriving AI Sector](https://computing.mit.edu/wp-content/uploads/2023/11/AIPolicyBrief.pdf) white paper by the MIT Schwarzman College of Computing, Dec. 11, 2023. (See also [related article in MIT News](https://news.mit.edu/2023/mit-group-releases-white-papers-governance-ai-1211).)
 * [LC Labs Artificial Intelligence Planning Framework](https://blogs.loc.gov/thesignal/2023/11/introducing-the-lc-labs-artificial-intelligence-planning-framework/) – US Library of Congress planning framework for responsible exploration and adoption of AI
-  * French translation: [Planification de projets IA dans les GLAM](https://github.com/altomator/Planification-de-projets-IA) ⭐ 1 | 🐛 0 | 📅 2025-05-23
+  * French translation: [Planification de projets IA dans les GLAM](https://github.com/altomator/Planification-de-projets-IA) ⭐ 1 | 🐛 0 | 📅 2026-12-18
 
 ## Conferences and Workshops<a title="Suggest an addition to the list!" href="https://forms.gle/aPA41GT5AmbxrTwq5"><img alt="Click button to suggest an addition" align="right" src="https://raw.githubusercontent.com/AI4LAM/awesome-ai4lam/main/.graphics/suggest-addition-small.svg"></a>
 
@@ -326,4 +326,4 @@ The contents of this page are licensed under the [Creative Commons CC0 1.0 Unive
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
